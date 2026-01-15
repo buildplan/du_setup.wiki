@@ -1,4 +1,4 @@
-Technical reference for the **Debian/Ubuntu Server Hardening Script** (`du_setup.sh`). 
+Technical reference for the **Debian/Ubuntu Server Hardening Script** ([`du_setup.sh`](https://github.com/buildplan/du_setup/blob/main/du_setup.sh)). 
 
 It is a Bash-based automation tool designed for the initial provisioning and security baseline configuration of fresh server instances. This script tries to be idempotent, but it is primarily designed to be run on a brand-new system.
 
